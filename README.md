@@ -29,7 +29,7 @@ A Discord bot with **94 slash commands** (moderation, logs, community, utilities
 
 `TypeScript` · `discord.js v14` · `Next.js` · `Drizzle` · `OAuth2` · `Docker`
 
-### [Hunter](https://github.com/Mehdevs/hunter): desktop companion app for Fortnite players
+### [Hunter](https://github.com/Mehdevs/hunter-showcase): desktop companion app for Fortnite players
 Electron + Python app that turns replay files and game logs into live stats, an in-game overlay and per-match reports, without touching the game process. Extended an open-source C# replay parser, shipped to real users with an NSIS installer, **Ed25519-signed incremental auto-updates** and licensing on Cloudflare Workers + KV. Co-developed with one collaborator; source private, architecture documented.
 
 `Electron` · `Python` · `C#` · `Cloudflare Workers` · `Ed25519`
@@ -46,7 +46,7 @@ A dependency-free CLI and hooks so Claude Code and Codex, driven by different pe
 | Project | What it is |
 |---|---|
 | [discord-bot-starter](https://github.com/Mehdevs/discord-bot-starter) | Modular discord.js v14 template: moderation, auto-mod, tickets, roles, giveaways, polls, FR/EN, SQLite, Docker. 115 tests |
-| [vantor-landing](https://github.com/Mehdevs/vantor-landing) | Premium fintech landing page in one dependency-free HTML file: scroll-driven 3D mock, animated charts, bento grid |
+| [vantor-landing](https://github.com/Mehdevs/vantor-landing) ([live](https://mehdevs.github.io/vantor-landing/)) | Premium fintech landing page in one dependency-free HTML file: scroll-driven 3D mock, animated charts, bento grid |
 
 ## Skills
 
